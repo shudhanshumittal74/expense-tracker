@@ -1,0 +1,5 @@
+body { min-height: 100vh; }
+.card { border-radius: 0.85rem; }
+.list-group-item { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.expense-text { overflow-wrap: anywhere; }
+.expense-actions { display: flex; gap: 0.5rem; flex-shrink: 0; }
